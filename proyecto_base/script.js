@@ -127,6 +127,9 @@ const PortfolioUtils = {
         return emailRegex.test(email);
     }
 };
+function hacerEjercicioGit(){
+    
+}
 
 // Hacer disponibles las utilidades globalmente para futuras expansiones
 window.PortfolioUtils = PortfolioUtils;
